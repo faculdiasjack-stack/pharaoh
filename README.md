@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>Versão 1.0.0</b> · Windows 10 e 11 (64 bits) · Em português · Gratuito, para uso não comercial
+  <b>Versão 1.0.1</b> · Windows 10 e 11 (64 bits) · Em português · Gratuito
 </p>
 
 <h3 align="center">
@@ -136,7 +136,12 @@ Um vídeo aberto no navegador disputa a placa e pode mais que dobrar o tempo da 
 <details>
 <summary><b>As minhas músicas vão para a internet?</b></summary>
 
-Não. A separação acontece no seu PC. A internet é usada para instalar, para baixar músicas de links, para atualizar o programa que faz esse download e para um teste de conexão ao abrir. O programa não envia estatísticas de uso.
+Não. A separação acontece no seu PC, e o programa não envia estatísticas de uso. A internet é usada para:
+
+- instalar;
+- ler links e baixar as músicas deles. Num link do Spotify, o nome da música e o do artista são pesquisados no YouTube;
+- atualizar o programa que faz esse download, quando ele falha;
+- ver, ao abrir, se há uma versão nova nesta página. O programa não manda nenhum dado seu, mas o GitHub vê o seu endereço de internet (IP), como todo site.
 </details>
 
 <details>
@@ -160,15 +165,30 @@ Ela é esvaziada. As músicas já separadas continuam guardadas. Com uma separa�
 <details>
 <summary><b>O Pharaoh se atualiza sozinho?</b></summary>
 
-Não. Para atualizar, baixe o instalador novo e rode por cima.
+Não. Quando sai uma versão nova, ele avisa, e o menu de Ajustes ganha um item que abre a página para baixar. Rode o instalador novo por cima.
+</details>
+
+<details>
+<summary><b>Onde ficam os meus dados, e como apago tudo?</b></summary>
+
+- **Músicas separadas:** na pasta que você escolheu. Para ver qual é, abra os Ajustes e clique em "Abrir a pasta das músicas".
+- **Lista, capas, ajustes, cópias das faixas e registro de erros:** em `%APPDATA%\Pharaoh`. O registro fica só no seu PC, ocupa cerca de 10 MB, no máximo, e pode ter nomes de pastas e de músicas. Leia antes de mandar a alguém.
+
+Desinstalar tira o programa e os modelos e deixa as duas pastas acima. Para apagar tudo, apague-as depois.
+</details>
+
+<details>
+<summary><b>Como sei que o arquivo é o original?</b></summary>
+
+Baixe só desta página. Para conferir, abra o PowerShell na pasta do arquivo e rode `Get-FileHash .\Pharaoh.exe`. O resultado precisa ser igual ao SHA-256 que está na página do lançamento.
 </details>
 
 ## Uso responsável
 
-Use só músicas suas, livres ou com autorização. Os termos do YouTube, em geral, não permitem baixar o conteúdo. Do Spotify, o programa lê só os dados da música; o áudio vem do YouTube.
+Use só músicas suas, livres ou com autorização. Os termos do YouTube, em geral, não permitem baixar o conteúdo. Do Spotify, o programa lê só os dados da música; o áudio vem do YouTube. Os termos do Spotify também valem para quem usa os links dele.
 
 ## Créditos e licenças
 
 O Pharaoh é feito sobre o [Ultimate Vocal Remover 6](https://github.com/Anjok07/ultimatevocalremovergui), de Anjok07 e colaboradores (licença MIT). Não é um produto oficial do UVR nem tem o apoio da equipe dele.
 
-Alguns modelos só permitem **uso não comercial**: não venda o Pharaoh nem cobre por ele. A lista completa de autores e licenças está em [CREDITOS.md](CREDITOS.md), e o histórico, em [CHANGELOG.md](CHANGELOG.md).
+Não venda o Pharaoh nem o publique com outro nome. Os modelos que separam a bateria em peças só permitem **uso não comercial**. A lista completa de autores e licenças está em [CREDITOS.md](CREDITOS.md), e o histórico, em [CHANGELOG.md](CHANGELOG.md).

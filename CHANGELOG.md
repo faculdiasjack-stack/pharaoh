@@ -1,5 +1,29 @@
 # Histórico de versões
 
+## 1.0.1 (28/12/2026)
+
+Versão de segurança e correção. Recomendada a todos: rode por cima da anterior. As músicas e os ajustes continuam.
+
+### Conferir o arquivo
+
+SHA-256 do `Pharaoh.exe`: `b25b0c053e059fa1d6f5131700b1fe1940c8e3b19d702f1c5f780301a32d3362`
+
+### Corrigido
+- **Tempo e tom:** na 1.0.0, a versão completa do som falhava e a música voltava ao original. O treino que acelera também falhava. Os dois voltaram a funcionar.
+
+### Segurança
+- O título gravado numa música não consegue mais abrir imagens do disco ou da rede.
+- Um arquivo que só finge ser música é recusado, em vez de levar o programa a abrir outros arquivos.
+- "Abrir a pasta" abre sempre a pasta, mesmo com um programa de mesmo nome ao lado.
+- Músicas de mais de 6 horas são recusadas com um aviso, em vez de travar o PC.
+- FFmpeg e certificados atualizados. O instalador confere de novo os modelos que já estavam no PC.
+
+### Novo
+- Aviso quando sai uma versão nova. Ele só abre a página de download: nada é baixado sozinho.
+
+### Privacidade
+- O teste de conexão ao abrir saiu. No lugar, o programa só vê o número da última versão publicada.
+
 ## 1.0.0 (27/12/2026)
 
 Primeira versão de lançamento. Substitui o instalador de 26/12/2026, que tinha o mesmo número: quem usa aquele deve rodar este por cima, e as músicas e os ajustes continuam. Com placa AMD, Intel ou RTX 50, leia antes o item "Saiu", no fim.
