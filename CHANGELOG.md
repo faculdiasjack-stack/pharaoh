@@ -1,12 +1,12 @@
 # Histórico de versões
 
-## 1.0.0 (26/12/2026)
+## 1.0.0 (27/12/2026)
 
-Primeira versão de lançamento.
+Primeira versão de lançamento. Substitui o instalador de 26/12/2026, que tinha o mesmo número: quem usa aquele deve rodar este por cima. As músicas e os ajustes continuam.
 
 ### Conferir o arquivo
 
-SHA-256 do `Pharaoh.exe`: `0873e38be574f91b9cd3b093c03eb5750b76e8eb71a7c894efb7cc0da8d7e072`
+SHA-256 do `Pharaoh.exe`: `a3c0dbad09b22ae54d5ce9c50fd538c980273c2ecc0832dda13b07347cb04e64`
 
 ### O que ela traz
 - Separação em "Voz e Instrumentos" ou Personalizada, com as faixas acendendo ao vivo e a porcentagem de cada uma.
@@ -16,14 +16,27 @@ SHA-256 do `Pharaoh.exe`: `0873e38be574f91b9cd3b093c03eb5750b76e8eb71a7c894efb7c
 - Linha "Bateria inteira", que controla todas as peças de uma vez.
 - Exportação de mixagem, faixas, cifras e vídeo.
 
-### Corrigido em relação às versões de teste
-- Um link que falhava ou era parado travava o programa até reiniciar.
-- O programa podia fechar sozinho ao abrir ou ao montar a tela de uma música.
-- Fechar a janela logo ao abrir deixava o programa preso, sem janela.
-- Falta de espaço ou de conexão no meio da fila agora pausa a fila, em vez de perder as músicas.
-- Exportação cancelada não deixa mais arquivos pela metade.
+### O que mudou em relação ao instalador de 26/12/2026
 
-### Melhorado
-- A busca de batidas devolve cerca de 690 MB de memória ao terminar (medido numa música de 6:20).
-- Os modelos saem da memória quando a fila acaba.
-- Abrir o programa de novo mostra a janela que já está aberta.
+**Independente.** O instalador traz o próprio motor e não precisa mais do Ultimate Vocal Remover 6.
+
+**Mais rápido e mais leve.** Medido no mesmo PC (GTX 1650 de 4 GB, Ryzen 5 5600G, 8 GB de RAM):
+
+| | Antes | Agora |
+| :-- | :-- | :-- |
+| Memória com o programa parado | 834 MB | 176 MB |
+| Abrir, da segunda vez em diante | 5,5 s | cerca de 3 s |
+| Mudar o tom, até ouvir | 24,3 s | 0,7 s |
+| Exportar 8 faixas em MP3 | 29,8 s | 12,5 a 17,7 s |
+| Trocar as cores ou o tamanho | 4 a 4,7 s | 0,7 a 1,4 s |
+
+O resultado da separação é o mesmo: numa música de teste com todas as opções marcadas, as 18 faixas saíram idênticas.
+
+**Corrigido**
+- Fechar o programa no meio da análise de uma música às vezes dava erro.
+- O botão de reiniciar da caixa de erro não abria o programa de novo.
+- O instalador agora confere o espaço em disco antes de trocar a versão anterior.
+
+**Saiu**
+- O uso de placas AMD e Intel. Nelas, a separação passa a ser feita pelo processador.
+- O suporte à linha RTX 50. O instalador avisa e não instala nada.
