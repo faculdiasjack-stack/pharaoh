@@ -6,7 +6,7 @@ Primeira versão de lançamento. Substitui o instalador de 26/12/2026, que tinha
 
 ### Conferir o arquivo
 
-SHA-256 do `Pharaoh.exe`: `a3c0dbad09b22ae54d5ce9c50fd538c980273c2ecc0832dda13b07347cb04e64`
+SHA-256 do `Pharaoh.exe`: `3633f877f8c881e8d5b3f55856900f7cb94e5765de366f3f295d053e3170771d`
 
 ### O que ela traz
 - Separação em "Voz e Instrumentos" ou Personalizada, com as faixas acendendo ao vivo e a porcentagem de cada uma.
