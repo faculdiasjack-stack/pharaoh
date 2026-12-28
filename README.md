@@ -21,7 +21,7 @@
 
 ---
 
-O Pharaoh recebe uma música, do seu PC ou de um link, e devolve cada instrumento numa faixa própria. Tudo abre num player em que você silencia, isola, muda o tom e treina no andamento que quiser. A separação roda no seu computador: a música não é enviada a nenhum servidor.
+O Pharaoh recebe uma música, do seu PC ou de um link, e separa voz, baixo, guitarra, violão, teclas e bateria em faixas próprias. Tudo abre num player em que você silencia, isola, muda o tom e treina no andamento que quiser. A separação roda no seu computador: a música não é enviada a nenhum servidor.
 
 ![Tela de uma música separada em faixas](imagens/musica.png)
 
@@ -29,7 +29,7 @@ O Pharaoh recebe uma música, do seu PC ou de um link, e devolve cada instrument
 
 ### Separa a música em faixas
 
-- **Voz e Instrumentos:** duas faixas, o caminho rápido para karaokê e acapella.
+- **Voz e Instrumentos:** duas faixas, o caminho rápido para karaokê e voz a capela.
 - **Separação Personalizada:** você marca o que quer em faixas próprias. O que não for marcado vai para a faixa "Outros".
 
 | Grupo | O que dá para separar |
@@ -45,7 +45,7 @@ O Pharaoh recebe uma música, do seu PC ou de um link, e devolve cada instrument
 
 ### Mostra o trabalho acontecendo
 
-Cada faixa acende quando fica pronta e já pode ser ouvida, enquanto as outras ainda estão sendo separadas. Dá para pôr várias músicas na fila.
+Cada faixa acende quando fica pronta e já pode ser ouvida, enquanto as outras ainda estão sendo separadas. Também dá para pôr várias músicas na fila: nesse caso, cada música entra na lista quando termina inteira.
 
 ![Separação em andamento, com parte das faixas já prontas](imagens/ao-vivo.png)
 
@@ -53,7 +53,7 @@ Cada faixa acende quando fica pronta e já pode ser ouvida, enquanto as outras a
 
 | Ferramenta | Para quê |
 | :-- | :-- |
-| **O que você vai tocar?** | Escreva "sou baixista" e o baixo é silenciado. |
+| **O que você vai tocar?** | Escreva "sou baixista" e a faixa do baixo é silenciada. |
 | **Tempo e tom** | Muda o andamento, o tom e a afinação. O som novo toca na hora. |
 | **Treino que acelera** | Repete um trecho, devagar no começo e mais rápido a cada volta. |
 | **Metrônomo inteligente** | Os cliques seguem as batidas da própria gravação. |
@@ -81,9 +81,9 @@ As músicas separadas ficam na tela inicial, com capa, BPM, tom e duração. Dá
 
 ## Instalação
 
-1. Abra a página de [lançamentos](../../releases/latest) e baixe o `Pharaoh.exe` (2,12 GB).
-2. Abra o arquivo. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**. O aviso aparece porque o programa não tem assinatura paga.
-3. Siga o instalador com a internet ligada. Ele traz o motor de separação e baixa sete modelos (2,48 GB) da página dos autores.
+1. Abra a página de [lançamentos](../../releases/latest) e baixe o `Pharaoh.exe` (cerca de 2 GB).
+2. Abra o arquivo. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**. O aviso aparece porque o programa não tem assinatura digital, que é paga.
+3. Siga o instalador com a internet ligada. Ele traz o motor de separação e baixa sete modelos (2,48 GB).
 
 Não é preciso instalar mais nada. Se o Ultimate Vocal Remover 6 já estiver no PC, ele não é alterado.
 
@@ -94,14 +94,15 @@ Não é preciso instalar mais nada. Se o Ultimate Vocal Remover 6 já estiver no
 | | |
 | :-- | :-- |
 | **Sistema** | Windows 10 ou 11, 64 bits |
-| **Placa de vídeo** | NVIDIA até a linha RTX 40 |
-| **Espaço para instalar** | 8 GB livres |
-| **Espaço para separar** | 14 GB livres durante uma Separação Personalizada, ou mais em músicas longas |
+| **Memória (RAM)** | 8 GB, como no PC dos testes. Com menos, não foi testado. |
+| **Placa de vídeo** | De preferência, NVIDIA da linha GTX 900 até a RTX 40, com o driver atualizado |
+| **Espaço para instalar** | 8 GB livres no disco do Windows, além do arquivo baixado |
+| **Espaço para separar** | 14 GB livres no disco do Windows durante uma Separação Personalizada. Uma música de 5 minutos pede 15,5 GB. |
 
 | Placa | O que acontece |
 | :-- | :-- |
-| NVIDIA até a linha RTX 40 | A placa faz a separação. Testado numa GTX 1650 de 4 GB; as outras ainda não foram testadas. |
-| AMD, Intel ou sem placa | Funciona pelo processador, bem mais devagar. O instalador avisa. |
+| NVIDIA da linha GTX 900 até a RTX 40 | A placa faz a separação. Testado numa GTX 1650 de 4 GB; as outras ainda não foram testadas. |
+| NVIDIA mais antiga, AMD, Intel ou sem placa | Funciona pelo processador, bem mais devagar. O instalador avisa, menos no caso da NVIDIA antiga. |
 | NVIDIA RTX 50 | Ainda não funciona. O instalador avisa e não instala nada. |
 
 ### Quanto tempo leva
@@ -111,8 +112,9 @@ Medido num PC com GTX 1650 de 4 GB, Ryzen 5 5600G e 8 GB de RAM:
 | Tarefa | Tempo |
 | :-- | :-- |
 | "Voz e Instrumentos", 24 s de música | cerca de 1 minuto |
+| "Voz e Instrumentos", 10 s de música, sem usar a placa | cerca de 2 minutos e meio |
 | Todas as opções marcadas, 48 s de música | cerca de 6 minutos |
-| Mudar o tom de uma música, até ouvir | menos de 1 segundo |
+| Mudar o tom de uma música, do clique até ouvir | menos de 2 segundos |
 
 Um vídeo aberto no navegador disputa a placa e pode mais que dobrar o tempo da separação.
 
@@ -120,7 +122,7 @@ Um vídeo aberto no navegador disputa a placa e pode mais que dobrar o tempo da 
 
 1. Clique em **+ Adicionar** e escolha um arquivo do computador, um link do YouTube ou do Spotify, ou uma pasta de faixas já separadas.
 2. Escolha **Voz e Instrumentos** ou **Separação Personalizada**.
-3. Ouça as faixas conforme ficam prontas e use as ferramentas da barra de baixo.
+3. Ouça as faixas conforme ficam prontas. Quando a separação termina, todas as ferramentas ficam disponíveis, como **Tempo e tom** e **Exportar**.
 
 | Atalho | Ação |
 | :-- | :-- |
@@ -134,13 +136,13 @@ Um vídeo aberto no navegador disputa a placa e pode mais que dobrar o tempo da 
 <details>
 <summary><b>As minhas músicas vão para a internet?</b></summary>
 
-Não. A separação acontece no seu PC. A internet é usada para instalar, para baixar músicas de links e o que esse download precisa, e para um teste de conexão ao abrir. O programa não envia estatísticas de uso.
+Não. A separação acontece no seu PC. A internet é usada para instalar, para baixar músicas de links, para atualizar o programa que faz esse download e para um teste de conexão ao abrir. O programa não envia estatísticas de uso.
 </details>
 
 <details>
 <summary><b>O tom ou o BPM saiu errado. E agora?</b></summary>
 
-BPM, tom e cifras são estimados pelo som e podem errar. O BPM e o tom podem ser corrigidos à mão, no **⋮** ao lado do nome da música.
+BPM, tom e cifras são estimados pelo som e podem errar. No **⋮** ao lado do nome da música, dá para escolher o tom certo e trocar o BPM pela metade ou pelo dobro.
 </details>
 
 <details>
@@ -152,7 +154,7 @@ O som novo toca na hora numa versão rápida, enquanto a versão completa é pre
 <details>
 <summary><b>O que acontece com a fila se eu fechar o programa?</b></summary>
 
-Ela é esvaziada. As músicas já separadas continuam guardadas.
+Ela é esvaziada. As músicas já separadas continuam guardadas. Com uma separação em andamento, o programa pede para você clicar em **Parar** antes de fechar.
 </details>
 
 <details>

@@ -2,7 +2,7 @@
 
 ## 1.0.0 (27/12/2026)
 
-Primeira versão de lançamento. Substitui o instalador de 26/12/2026, que tinha o mesmo número: quem usa aquele deve rodar este por cima. As músicas e os ajustes continuam.
+Primeira versão de lançamento. Substitui o instalador de 26/12/2026, que tinha o mesmo número: quem usa aquele deve rodar este por cima, e as músicas e os ajustes continuam. Com placa AMD, Intel ou RTX 50, leia antes o item "Saiu", no fim.
 
 ### Conferir o arquivo
 
@@ -18,19 +18,19 @@ SHA-256 do `Pharaoh.exe`: `a3c0dbad09b22ae54d5ce9c50fd538c980273c2ecc0832dda13b0
 
 ### O que mudou em relação ao instalador de 26/12/2026
 
-**Independente.** O instalador traz o próprio motor e não precisa mais do Ultimate Vocal Remover 6.
+**Independente.** O instalador já traz o motor, feito a partir do Ultimate Vocal Remover 6, e não precisa mais dele instalado.
 
 **Mais rápido e mais leve.** Medido no mesmo PC (GTX 1650 de 4 GB, Ryzen 5 5600G, 8 GB de RAM):
 
 | | Antes | Agora |
 | :-- | :-- | :-- |
-| Memória com o programa parado | 834 MB | 176 MB |
+| Memória com o programa parado | 834 MB | cerca de 170 MB |
 | Abrir, da segunda vez em diante | 5,5 s | cerca de 3 s |
-| Mudar o tom, até ouvir | 24,3 s | 0,7 s |
+| Mudar o tom, do clique até ouvir | cerca de 25 s | menos de 2 s |
 | Exportar 8 faixas em MP3 | 29,8 s | 12,5 a 17,7 s |
 | Trocar as cores ou o tamanho | 4 a 4,7 s | 0,7 a 1,4 s |
 
-O resultado da separação é o mesmo: numa música de teste com todas as opções marcadas, as 18 faixas saíram idênticas.
+O resultado da separação é o mesmo: numa música de teste com todas as opções marcadas e o sorteio do modelo do baixo travado, as 18 faixas saíram idênticas.
 
 **Corrigido**
 - Fechar o programa no meio da análise de uma música às vezes dava erro.
